@@ -1,0 +1,98 @@
+---
+## Author
+author:
+  name: Скалозуб Александр
+  degrees: DSc
+  orcid: 0000-0002-0877-7063
+  email: 1032241329@rudn.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+## Title
+title: Лабораторная работа №8
+subtitle: Планировщик событий
+license: CC BY
+date: 2026-02-10
+## Generic options
+lang: ru-RU
+crossref:
+  lof-title: Список иллюстраций
+  lot-title: Список таблиц
+  lol-title: Листинги
+## Formats
+format:
+### Pdf output format
+  beamer:
+    pdf-engine: lualatex
+    include-in-header: 
+      text: |
+        \usepackage{fontspec}
+        \setmainfont{Noto Serif}
+        \setsansfont{Noto Sans}
+    toc: true
+    toc-title: Содержание
+    number-sections: true
+    colorlinks: false
+    toc-depth: 2
+    slide_level: 2
+    aspectratio: 169
+    section-titles: true
+    theme: Madrid
+#### Language
+    babel-lang: russian
+    babel-otherlangs: english
+### Html output
+  revealjs:
+    transition: slide
+    margin: 0.2
+    smaller: false
+    output-ext: html
+    theme: beige
+    logo: _resources/image/logo_rudn.png
+---
+# Информация
+
+## Докладчик
+
+  * Скалозуб Александр
+  * студент 
+  * Российский университет дружбы народов им. П. Лумумбы
+  * [1032241329@rudn.ru](mailto:1032241329@rudn.ru)
+  * <https://github.com/adskalozub>
+
+# Цель работы
+
+Получение навыков работы с планировщиками событий cron и at.
+
+# Задание
+
+Поработать с планировщиком событий cron и at.
+
+# Выполнение лабораторной работы
+
+![](SC68.png)
+
+Рис 1. Проверяем статус
+
+![](SC69.png){#fig:001 width=70%}
+
+Рис 2. Выводи содержимое файлов
+
+![](SC70.png){#fig:002 width=70%}
+
+Рис 3. Редактируем файл
+
+![](SC71.png){#fig:003 width=70%}
+
+Рис 4. Редактируем файл
+
+![](SC72.png){#fig:004 width=70%}
+
+Рис 5. Выводим статус
+
+# Выводы
+
+Научились пользоваться планировщиком

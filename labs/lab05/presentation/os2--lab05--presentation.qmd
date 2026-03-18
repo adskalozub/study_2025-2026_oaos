@@ -1,0 +1,135 @@
+---
+## Author
+author:
+  name: Скалозуб Александр
+  degrees: DSc
+  orcid: 0000-0002-0877-7063
+  email: 1032241329@rudn.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+## Title
+title: Лабораторная работа №5
+subtitle: Управление системными службами
+license: CC BY
+date: 2026-02-10
+## Generic options
+lang: ru-RU
+crossref:
+  lof-title: Список иллюстраций
+  lot-title: Список таблиц
+  lol-title: Листинги
+## Formats
+format:
+### Pdf output format
+  beamer:
+    pdf-engine: lualatex
+    include-in-header: 
+      text: |
+        \usepackage{fontspec}
+        \setmainfont{Noto Serif}
+        \setsansfont{Noto Sans}
+    toc: true
+    toc-title: Содержание
+    number-sections: true
+    colorlinks: false
+    toc-depth: 2
+    slide_level: 2
+    aspectratio: 169
+    section-titles: true
+    theme: Madrid
+#### Language
+    babel-lang: russian
+    babel-otherlangs: english
+### Html output
+  revealjs:
+    transition: slide
+    margin: 0.2
+    smaller: false
+    output-ext: html
+    theme: beige
+    logo: _resources/image/logo_rudn.png
+---
+
+# Информация
+
+## Докладчик
+
+  * Скалозуб Александр
+  * студент 
+  * Российский университет дружбы народов им. П. Лумумбы
+  * [1032241329@rudn.ru](mailto:1032241329@rudn.ru)
+  * <https://github.com/adskalozub>
+
+# Цель работы
+
+Получить навыки управления системными службами операционной системы посредством systemd.
+
+# Задание
+
+Научится управлять системными службами операционной системы посредством systemd
+
+# Выполнение лабораторной работы
+
+![](SC39.png){#fig:001 width=70%}
+
+Рис 1. устанавливаем vsftpd
+
+![](SC40.png){#fig:002 width=70%}
+
+Рис 2. смотрим статус vsftpd
+
+![](SC41.png){#fig:003 width=70%}
+
+Рис 3. подключение systemctl
+
+![](SC42.png){#fig:004 width=70%}
+
+Рис 4. выводим systemctl
+
+![](SC43.png){#fig:005 width=70%}
+
+Рис 5. выводим systemctl
+
+![](SC44.png){#fig:006 width=70%}
+
+Рис 6. устанавливаем необходимые пакеты
+
+![](SC45.png){#fig:007 width=70%}
+
+Рис 7. выводим статус
+
+![](SC46.png){#fig:008 width=70%}
+
+Рис 8. запускаем службы
+
+![](SC47.png){#fig:009 width=70%}
+
+Рис 9. смотрим параметры
+
+![](SC48.png){#fig:010 width=70%}
+
+Рис 10. смотрим параметры
+
+![](SC49.png){#fig:011 width=70%}
+
+Рис 11. редактируем параметры systemctl
+
+![](SC50.png){#fig:012 width=70%}
+
+Рис 12. смотрим параметры
+
+![](SC51.png){#fig:012 width=70%}
+
+Рис 13. смотрим параметры
+
+![](SC52.png){#fig:013 width=70%}
+
+Рис 14. выстав параметры
+
+# Выводы
+
+Мы научились работать со службами

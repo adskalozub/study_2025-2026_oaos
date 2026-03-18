@@ -1,0 +1,118 @@
+---
+## Author
+author:
+  name: Скалозуб Александр
+  degrees: DSc
+  orcid: 0000-0002-0877-7063
+  email: 1032241329@rudn.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+## Title
+title: Лабораторная работа №1
+subtitle: Установка и конфигурация операционной системы на виртуальную машину
+license: CC BY
+date: 2026-02-10
+## Generic options
+lang: ru-RU
+crossref:
+  lof-title: Список иллюстраций
+  lot-title: Список таблиц
+  lol-title: Листинги
+## Formats
+format:
+### Pdf output format
+  beamer:
+    pdf-engine: lualatex
+    include-in-header: 
+      text: |
+        \usepackage{fontspec}
+        \setmainfont{Noto Serif}
+        \setsansfont{Noto Sans}
+    toc: true
+    toc-title: Содержание
+    number-sections: true
+    colorlinks: false
+    toc-depth: 2
+    slide_level: 2
+    aspectratio: 169
+    section-titles: true
+    theme: Madrid
+#### Language
+    babel-lang: russian
+    babel-otherlangs: english
+### Html output
+  revealjs:
+    transition: slide
+    margin: 0.2
+    smaller: false
+    output-ext: html
+    theme: beige
+    logo: _resources/image/logo_rudn.png
+---
+
+# Информация
+
+## Докладчик
+
+  * Скалозуб Александр
+  * студент 
+  * Российский университет дружбы народов им. П. Лумумбы
+  * [1032241329@rudn.ru](mailto:1032241329@rudn.ru)
+  * <https://github.com/adskalozub>
+
+# Цель работы
+
+Целью данной работы является приобретение практических навыков установки опера-
+ционной системы на виртуальную машину, настройки минимально необходимых для
+дальнейшей работы сервисов.
+
+# Выполнение  лабораторной работы
+
+## Создание виртуальной машины 
+
+![Даем название и выбираем образ диска](image/1.png)
+
+#
+
+![Задаем размер диска для виртуальной машины](image/2.png)
+
+#
+
+![Задаем размер оперативной памяти и число ЦПУ для виртуальной машины](image/3.png)
+
+#
+
+![Выбираем образ установленного диска](image/4.png)
+
+## Конфигурации при установлении ОС 
+
+![Выбираем английский язык при установке](image/5.png)
+
+#
+
+![В качестве базового окружения выбираем Server with GUI с дополнением Development Tools](image/6.png)
+
+#
+
+![Ставим пароль для root аккаунта](image/7.png)
+
+## Последнии шаги после установки 
+
+![Установка ОС завершена](image/8.png)
+
+#
+
+![Вводим пароль для входа в систему](image/9.png)
+
+#
+
+![Устанавливаем гостевую ОС(image/10.png)
+
+## Вывод
+
+Я приобрел практические навыки установки операционной системы и настроил минимальную конфигурацию для дальнейшей работы
+

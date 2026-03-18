@@ -1,0 +1,124 @@
+---
+## Author
+author:
+  name: Скалозуб Александр
+  degrees: DSc
+  orcid: 0000-0002-0877-7063
+  email: 1032241329@rudn.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+## Title
+title: Лабораторная работа №7
+subtitle: Управление журналами событий в системе
+license: CC BY
+date: 2026-02-10
+## Generic options
+lang: ru-RU
+crossref:
+  lof-title: Список иллюстраций
+  lot-title: Список таблиц
+  lol-title: Листинги
+## Formats
+format:
+### Pdf output format
+  beamer:
+    pdf-engine: lualatex
+    include-in-header: 
+      text: |
+        \usepackage{fontspec}
+        \setmainfont{Noto Serif}
+        \setsansfont{Noto Sans}
+    toc: true
+    toc-title: Содержание
+    number-sections: true
+    colorlinks: false
+    toc-depth: 2
+    slide_level: 2
+    aspectratio: 169
+    section-titles: true
+    theme: Madrid
+#### Language
+    babel-lang: russian
+    babel-otherlangs: english
+### Html output
+  revealjs:
+    transition: slide
+    margin: 0.2
+    smaller: false
+    output-ext: html
+    theme: beige
+    logo: _resources/image/logo_rudn.png
+---
+
+# Информация
+
+## Докладчик
+
+  * Скалозуб Александр
+  * студент 
+  * Российский университет дружбы народов им. П. Лумумбы
+  * [1032241329@rudn.ru](mailto:032241329@rudn.ru)
+  * <https://github.com/adskalozub>
+
+# Цель работы
+
+Получить навыки работы с журналами мониторинга различных событий в системе.
+
+# Задание
+
+Поработать с журналом мониторинга событий в системе
+
+# Выполнение лабораторной работы
+
+![](SC57.png){#fig:001 width=70%}
+
+Рис 1. смотрим логи
+
+![](SC58.png){#fig:002 width=70%}
+
+Рис 2. Смотрим логи
+
+![](SC59.png){#fig:003 width=70%}
+
+Рис 3. запускаем httpd и смотрим логи
+
+![](SC60.png){#fig:004 width=70%}
+
+Рис 4. Создаём файл конфигурации и редактируем его
+
+![](SC61.png){#fig:005 width=70%}
+
+Рис 5. перезапускаем httpd
+
+![](SC62.png){#fig:006 width=70%}
+
+Рис 6. создаем файл конфигурации и редактируем его
+
+![](SC63.png){#fig:007 width=70%}
+
+Рис 7. перезапускаем службу и смотрим логи Рис
+
+![](SC64.png){#fig:008 width=70%}
+
+Рис 8. Смотрим логи
+
+![](SC65.png){#fig:009 width=70%}
+
+Рис 9. Смотрим логи
+
+![](SC66.png){#fig:010 width=70%}
+
+Рис 10. Смотрим логи
+
+![](SC67.png){#fig:011 width=70%}
+
+Рис 11. Создаем файл, настраиваем его и выводи логи
+
+# Вывод
+
+Научились работать с логами
+

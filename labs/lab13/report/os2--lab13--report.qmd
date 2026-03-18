@@ -1,0 +1,149 @@
+---
+# Preamble
+
+## Author
+author:
+  name: Скалозуб Александр
+  degrees: DSc
+  orcid: 0000-0002-0877-7063
+  email: 1032241329@rudn.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+## Title
+title: "Лабораторная работа № 13"
+subtitle: "Фильтр пакетов"
+license: "CC BY"
+## Generic options
+lang: ru-RU
+number-sections: true
+toc: true
+toc-title: "Содержание"
+toc-depth: 2
+## Crossref customization
+crossref:
+  lof-title: "Список иллюстраций"
+  lot-title: "Список таблиц"
+  lol-title: "Листинги"
+## Bibliography
+bibliography:
+  - bib/cite.bib
+csl: _resources/csl/gost-r-7-0-5-2008-numeric.csl
+## Formats
+format:
+  ### Pdf output format
+  pdf:
+    toc: true
+    number-sections: true
+    colorlinks: false
+    toc-depth: 2
+    lof: true # List of figures
+    lot: true # List of tables
+    #### Document
+    documentclass: scrreprt
+    papersize: a4
+    fontsize: 12pt
+    linestretch: 1.5
+    #### Language
+    babel-lang: russian
+    babel-otherlangs: english
+    #### Biblatex
+    cite-method: biblatex
+    biblio-style: numeric
+    biblatexoptions:
+      - backend=biber
+      - langhook=extras
+      - autolang=other*
+    #### Misc options
+    csquotes: true
+    indent: true
+    header-includes: |
+      \usepackage{indentfirst}
+      \usepackage{float}
+      \floatplacement{figure}{H}
+      \usepackage{lmodern}
+  ### Docx output format
+  docx:
+    toc: true
+    number-sections: true
+    toc-depth: 2
+---
+
+# Цель работы
+
+Получить навыки настройки пакетного фильтра в Linux.
+
+# Задание
+
+Поработать с пакетным фильтром в Linux.
+
+# Выполнение лабораторной работы
+
+![](SC107.png){#fig:001 width=70%}
+
+Рис 1. Определяем пользователя и его принадлежности 
+
+![](SC108.png){#fig:002 width=70%}
+
+Рис 2. определяем принадлежность админа 
+
+![](SC109.png){#fig:003 width=70%}
+
+Рис 3. открываем файл sudoers в редакторе vi и изменяем параметр  %wheel
+
+![](SC110.png){#fig:004 width=70%}
+
+Рис 4. создаем пользователя alice и даем ему пароль в принадлежности wheel
+
+![](SC111.png){#fig:005 width=70%}
+
+Рис 5. Создаем пользователя bob и делаем те же манипуляции 
+
+![](SC112.png){#fig:006 width=70%}
+
+Рис 6. проверяем create\_home на параметр yes
+
+![](SC113.png){#fig:007 width=70%}
+
+Рис 7. проверяем usergroups\_enab на значение no и меняем его на no
+
+![](SC114.png){#fig:008 width=70%}
+
+Рис 8. создаем директории
+
+![](SC115.png){#fig:009 width=70%}
+
+Рис 9. работаем с имеющимися пользователями
+
+![](SC116.png){#fig:010 width=70%}
+
+Рис 10. Работаем с пользователями 
+
+![](SC117.png){#fig:011 width=70%}
+
+Рис 11. Работаем с группами
+
+# Выводы
+
+Мы получили навыки для настройки пакетного фильтра в Linux.
+
+# Ответы на контрольные вопросы
+
+1. firewalld  
+
+2. firewall-cmd --zone=public --add-port=2355/udp --permanent  
+
+3. firewall-cmd --list-all  
+
+4. firewall-cmd --remove-service=vnc-server --permanent  
+
+5. firewall-cmd --reload  
+
+6. firewall-cmd --zone=public --list-interfaces или firewall-cmd --list-all  
+
+7. firewall-cmd --zone=public --add-interface=eno1 --permanent  
+
+8. в зону по умолчанию (обычно `public`)

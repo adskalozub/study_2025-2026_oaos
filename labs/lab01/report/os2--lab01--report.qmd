@@ -1,0 +1,126 @@
+---
+# Preamble
+
+## Author
+author:
+  name: Скалозуб Александр
+  degrees: DSc
+  orcid: 0000-0002-0877-7063
+  email: 1032241329@rudn.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+## Title
+title: "Лабораторная работа № 1"
+subtitle: "Установка и конфигурация операционной системы на виртуальную машину"
+license: "CC BY"
+## Generic options
+lang: ru-RU
+number-sections: true
+toc: true
+toc-title: "Содержание"
+toc-depth: 2
+## Crossref customization
+crossref:
+  lof-title: "Список иллюстраций"
+  lot-title: "Список таблиц"
+  lol-title: "Листинги"
+## Bibliography
+bibliography:
+  - bib/cite.bib
+csl: _resources/csl/gost-r-7-0-5-2008-numeric.csl
+## Formats
+format:
+  ### Pdf output format
+  pdf:
+    toc: true
+    number-sections: true
+    colorlinks: false
+    toc-depth: 2
+    lof: true # List of figures
+    lot: true # List of tables
+    #### Document
+    documentclass: scrreprt
+    papersize: a4
+    fontsize: 12pt
+    linestretch: 1.5
+    #### Language
+    babel-lang: russian
+    babel-otherlangs: english
+    #### Biblatex
+    cite-method: biblatex
+    biblio-style: numeric
+    biblatexoptions:
+      - backend=biber
+      - langhook=extras
+      - autolang=other*
+    #### Misc options
+    csquotes: true
+    indent: true
+    header-includes: |
+      \usepackage{indentfirst}
+      \usepackage{float}
+      \floatplacement{figure}{H}
+      \usepackage{lmodern}
+  ### Docx output format
+  docx:
+    toc: true
+    number-sections: true
+    toc-depth: 2
+---
+
+## Цель работы
+
+Целью данной работы является приобретение практических навыков установки опера-
+ционной системы на виртуальную машину, настройки минимально необходимых для
+дальнейшей работы сервисов.
+
+# Выполнение  лабораторной работы
+
+## Создание виртуальной машины 
+
+![Даем название и выбираем образ диска](image/1.png)
+
+#
+
+![Задаем размер диска для виртуальной машины](image/2.png)
+
+#
+
+![Задаем размер оперативной памяти и число ЦПУ для виртуальной машины](image/3.png)
+
+#
+
+![Выбираем образ установленного диска](image/4.png)
+
+## Конфигурации при установлении ОС 
+
+![Выбираем английский язык при установке](image/5.png)
+
+#
+
+![В качестве базового окружения выбираем Server with GUI с дополнением Development Tools](image/6.png)
+
+#
+
+![Ставим пароль для root аккаунта](image/7.png)
+
+## Последнии шаги после установки 
+
+![Установка ОС завершена](image/8.png)
+
+#
+
+![Вводим пароль для входа в систему](image/9.png)
+
+#
+
+![Устанавливаем гостевую ОС(image/10.png)
+
+## Вывод
+
+Я приобрел практические навыки установки операционной системы и настроил минимальную конфигурацию для дальнейшей работы
+

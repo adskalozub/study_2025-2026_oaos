@@ -1,0 +1,163 @@
+---
+## Author
+author:
+  name: Скалозуб Александр
+  degrees: DSc
+  orcid: 0000-0002-0877-7063
+  email: 1032241329@rudn.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+## Title
+title: Лабораторная работа №14
+subtitle: Партиции, файловые системы, монтирование
+license: CC BY
+date: 2026-02-10
+## Generic options
+lang: ru-RU
+crossref:
+  lof-title: Список иллюстраций
+  lot-title: Список таблиц
+  lol-title: Листинги
+## Formats
+format:
+### Pdf output format
+  beamer:
+    pdf-engine: lualatex
+    include-in-header: 
+      text: |
+        \usepackage{fontspec}
+        \setmainfont{Noto Serif}
+        \setsansfont{Noto Sans}
+    toc: true
+    toc-title: Содержание
+    number-sections: true
+    colorlinks: false
+    toc-depth: 2
+    slide_level: 2
+    aspectratio: 169
+    section-titles: true
+    theme: Madrid
+#### Language
+    babel-lang: russian
+    babel-otherlangs: english
+### Html output
+  revealjs:
+    transition: slide
+    margin: 0.2
+    smaller: false
+    output-ext: html
+    theme: beige
+    logo: _resources/image/logo_rudn.png
+---
+
+# Информация
+
+## Докладчик
+
+  * Скалозуб Александр
+  * студент 
+  * Российский университет дружбы народов им. П. Лумумбы
+  * [1032241329@rudn.ru](mailto:1032241329@rudn.ru)
+  * <https://github.com/adskalozub>
+
+# Цель работы
+
+Получить навыки создания разделов на диске и файловых систем. Получить навыки монтирования файловых систем.
+
+# Задание
+
+Научиться создавать разделы на диске и файловые системы, монтировать файловые системы.
+
+# Выполнение лабораторной работы
+
+![](SC119.png){#fig:001 width=70%}
+
+Рис 1. Создаем виртуальный диск
+
+![](SC120.png){#fig:002 width=70%}
+
+Рис 2. Диск создан
+
+![](SC121.png){#fig:003 width=70%}
+
+Рис 3. Проверка дисков
+
+![](SC122.png){#fig:004 width=70%}
+
+Рис 4. Проверка инструментов
+
+![](SC123.png){#fig:005 width=70%}
+
+Рис 5. Вывод информации
+
+![](SC124.png){#fig:006 width=70%}
+
+Рис 6. Создаем раздел размером в 100 Мбайт
+
+![](SC125.png){#fig:008 width=70%}
+
+Рис 7. изменяем раздел
+
+![](SC126.png){#fig:009 width=70%}
+
+Рис 8. Проверка 
+
+![](SC127.png){#fig:010 width=70%}
+
+Рис 9. Создаем новый раздел 
+
+![](SC128.png){#fig:011 width=70%}
+
+Рис 10. Создаем новый раздел
+
+![](SC129.png){#fig:012 width=70%}
+
+Рис 11. проверка  
+
+![](SC130.png){#fig:013 width=70%}
+
+Рис 12. создание раздела 
+
+![](SC131.png){#fig:014 width=70%}
+
+Рис 13. Выбираем раздел
+
+![](SC132.png){#fig:015 width=70%}
+
+Рис 14. Проверка 
+
+![](SC133.png){#fig:016 width=70%}
+
+Рис 15. Не удалось выполнить этап из-за
+
+![](SC134.png){#fig:017 width=70%}
+![](SC135.png){#fig:018 width=70%}
+![](SC136.png){#fig:019 width=70%}
+
+Рис 16. вывод информации
+
+![](SC137.png){#fig:020 width=70%}
+
+Рис 17. вывод информации
+
+![](SC138.png){#fig:021 width=70%}
+
+Рис 18. Настройка раздела и проверка
+
+![](SC139.png){#fig:022 width=70%}
+
+Рис 19. Настройка и проверка
+
+
+Рис 20. Создаем директорию и выводим информацию
+
+
+Рис 21. Выводим информацию по разделам
+
+# Вывод
+
+Научились создавать и редактировать разделы дисков

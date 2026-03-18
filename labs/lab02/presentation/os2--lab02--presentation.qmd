@@ -1,0 +1,122 @@
+---
+## Author
+author:
+  name: Скалозуб Александр
+  degrees: DSc
+  orcid: 0000-0002-0877-7063
+  email: 1032244850@rudn.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+## Title
+title: Лабораторная работа №2
+subtitle: Управление пользователями и группами.			
+license: CC BY
+date: 2026-02-10
+## Generic options
+lang: ru-RU
+crossref:
+  lof-title: Список иллюстраций
+  lot-title: Список таблиц
+  lol-title: Листинги
+## Formats
+format:
+### Pdf output format
+  beamer:
+    pdf-engine: lualatex
+    include-in-header: 
+      text: |
+        \usepackage{fontspec}
+        \setmainfont{Noto Serif}
+        \setsansfont{Noto Sans}
+    toc: true
+    toc-title: Содержание
+    number-sections: true
+    colorlinks: false
+    toc-depth: 2
+    slide_level: 2
+    aspectratio: 169
+    section-titles: true
+    theme: Madrid
+#### Language
+    babel-lang: russian
+    babel-otherlangs: english
+### Html output
+  revealjs:
+    transition: slide
+    margin: 0.2
+    smaller: false
+    output-ext: html
+    theme: beige
+    logo: _resources/image/logo_rudn.png
+---
+
+# Информация
+
+## Докладчик
+
+  * Скалозуб Александр
+  * студент 
+  * Российский университет дружбы народов им. П. Лумумбы
+  * [1032241329@rudn.ru](mailto:1032241329@rudn.ru)
+  * <https://github.com/adskalozub>
+
+## Цель работы
+
+Получить представление о работе с учётными записями пользователей и группами пользователей в операционной системе типа Linux.
+
+## Задание
+
+Поработать с учетными записями
+
+## Ход выполнение лабораторной работы
+
+![](SC1.PNG)
+
+Рис 1. Определяем пользователя и его принадлежности 
+
+![](SC2.PNG)
+Рис 2. определяем принадлежность админа 
+
+![](SC3.PNG)
+
+Рис 3. открываем файл sudoers в редакторе vi и изменяем параметр  %wheel
+
+![](SC4.PNG)
+
+Рис 4. создаем пользователя alice и даем ему пароль в принадлежности wheel
+
+![](SC5.PNG)
+
+Рис 5. Создаем пользователя bob и делаем те же манипуляции 
+
+![](SC6.PNG)
+
+Рис 6. проверяем create\_home на параметр yes
+
+![](SC7.PNG)
+
+Рис 7. проверяем usergroups\_enab на значение no и меняем его на no
+
+![](SC8.PNG)
+
+Рис 8. создаем директории
+
+![](SC9.PNG)
+
+Рис 9. работаем с имеющимися пользователями
+
+![](SC10.PNG)
+
+Рис 10. Работаем с пользователями 
+
+![](SC11.PNG)
+
+Рис 11. Работаем с группами
+
+## Выводы
+
+Мы научились работать с группами и пользователями в linux
